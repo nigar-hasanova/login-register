@@ -1,0 +1,32 @@
+.page {
+    padding: 51px 0 104px 0;
+}
+
+.logo {
+    display: flex;
+    column-gap: 5px;
+}
+
+.logo p {
+    color: var(--T, #313131);
+    font-family: Poppins;
+    font-size: 35.333px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 150%;
+    letter-spacing: -0.353px;
+}
+
+.pageBody {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+@media only screen and (max-width:900px) {
+    .pageBody {
+        flex-direction: column;
+        gap: 20px;
+        justify-content: center;
+    }
+}

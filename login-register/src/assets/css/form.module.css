@@ -1,0 +1,235 @@
+form {
+    display: flex;
+    flex-direction: column;
+    row-gap: 40px;
+}
+
+.formTop {
+    display: flex;
+    flex-direction: column;
+    row-gap: 16px;
+}
+
+.formTop h2 {
+    color: var(--T, #313131);
+    font-family: Poppins;
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+}
+
+.formTop p {
+    color: var(--T, #313131);
+    font-family: Poppins;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    opacity: 0.75;
+}
+
+.inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.email,
+.password {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.email label,
+.passwordInp label {
+    color: #1C1B1F;
+    font-family: Poppins;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.email input,
+.inputWrapper input {
+    width: 100%;
+    height: 56px;
+    padding: 8px 0 8px 16px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+.email input::placeholder,
+.inputWrapper input::placeholder {
+    color: #1C1B1F;
+    font-family: Poppins;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    opacity: 0.5;
+}
+
+.passwordInp {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.inputWrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.inputWrapper input {
+    width: 100%;
+    padding-right: 40px;
+}
+
+.eyeIcon {
+    position: absolute;
+    right: 12px;
+    cursor: pointer;
+}
+
+.rem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+}
+
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.remember p {
+    color: var(--T, #313131);
+    font-family: Poppins;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}
+
+.remember img {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+.forgot {
+    color: #FF8682;
+    text-align: right;
+    font-family: Poppins;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}
+
+.btnWrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+form button {
+    display: flex;
+    height: 48px;
+    padding: 8px 16px;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    align-self: stretch;
+    border-radius: 4px;
+    background: var(--P, #515DEF);
+    color: #F3F3F3;
+    font-family: Poppins;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+}
+
+.formRegister {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    align-items: center;
+}
+
+.formRegister p {
+    color: var(--T, #313131);
+    text-align: center;
+    font-family: Poppins;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}
+
+.formRegister .register {
+    color: #FF8682;
+    font-family: Poppins;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+}
+
+.loginWith {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+.loginWith hr {
+    height: 0.5px;
+    flex: 1 0 0;
+    opacity: 0.25;
+    background: var(--T, #313131);
+}
+
+.loginWith p {
+    color: var(--T, #313131);
+    font-family: Poppins;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    opacity: 0.5;
+}
+
+.mediaIcons {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+}
+
+.mediaIcons .media {
+    display: flex;
+    padding: 16px 24px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex: 1 0 0;
+    border-radius: 4px;
+    border: 1px solid var(--P, #515DEF);
+    cursor: pointer;
+}
+
+.inputGrid {
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    grid-template-rows: repeat(2, auto);
+    gap: 20px;
+}
