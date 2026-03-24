@@ -58,3 +58,14 @@ button {
     width: 500px;
     align-self: center;
 }
+
+.error-text {
+    font-size: 12px;
+    font-family: Poppins;
+    color: red;
+    font-weight: 300;
+}
+
+.errorInput {
+    border: 1px solid red !important;
+}

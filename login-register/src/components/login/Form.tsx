@@ -8,8 +8,9 @@ import checkh from '../../assets/icons/checkh.svg'
 import { useFormik } from 'formik'
 import { useDispatch } from 'react-redux'
 import { useSignInMutation } from '../../store/auth'
-import loginSchema from '../../validation/login'
+import { loginSchema } from '../../validation/login'
 import { setToken } from '../../store/slices/LoginSlice'
+import toast from 'react-hot-toast'
 
 export default function Form() {
   const navigate = useNavigate();
@@ -30,11 +31,25 @@ export default function Form() {
 
         console.log(data);
         dispatch(setToken(data.idToken));
+        toast.success('Giriş uğurludur!', {
+          duration: 4000,
+          style: {
+            background: '#4BB543',
+            color: 'white',
+          }
+        });
         setTimeout(() => {
           navigate('/');
         }, 800)
       } catch (error) {
         console.log(error);
+        toast.error('Email və ya parol yanlışdır!', {
+          duration: 4000,
+          style: {
+            background: '#FF4C4C',
+            color: 'white',
+          }
+        });
       }
     }
   })
@@ -52,7 +67,18 @@ export default function Form() {
             name="email"
             id="email"
             placeholder='john.doe@gmail.com'
+            onChange={formik.handleChange}
+            onBlur={formik.handleBlur}
+            value={formik.values.email}
+            className={
+              formik.touched.email && formik.errors.email ? "errorInput" : ""
+            }
           />
+          {
+            formik.errors.email && formik.touched.email
+            &&
+            <small className='error-text'>{formik.errors.email}</small>
+          }
         </div>
         <div className={classes.password}>
           <div className={classes.passwordInp}>
@@ -64,7 +90,16 @@ export default function Form() {
                 id="password"
                 name="password"
                 placeholder="Password"
+                onChange={formik.handleChange}
+                onBlur={formik.handleBlur}
+                value={formik.values.password}
+                className={
+                  formik.touched.password && formik.errors.password ? "errorInput" : ""
+                }
               />
+              {formik.errors.password && formik.touched.password && (
+                <small className='error-text'>{formik.errors.password}</small>
+              )}
               <img
                 src={eyeSvg}
                 alt="eye"
@@ -113,6 +148,6 @@ export default function Form() {
         </div>
       </div>
 
-    </form>
+    </form >
   )
 }

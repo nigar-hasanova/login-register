@@ -81,7 +81,7 @@ form {
 .inputWrapper {
     position: relative;
     display: flex;
-    align-items: center;
+    flex-direction: column;
 }
 
 .inputWrapper input {
@@ -93,6 +93,8 @@ form {
     position: absolute;
     right: 12px;
     cursor: pointer;
+    top: 30%;
+    transform: translateY(-30%);
 }
 
 .rem {
@@ -232,4 +234,8 @@ form button {
     grid-template-columns: repeat(2, auto);
     grid-template-rows: repeat(2, auto);
     gap: 20px;
+}
+
+.errorInput {
+    border: 1px solid red;
 }
