@@ -69,3 +69,13 @@ button {
 .errorInput {
     border: 1px solid red !important;
 }
+
+table {
+    border: 1px solid black;
+}
+
+table td {
+    border: 1px solid black;
+    min-width: 100px;
+    padding: 10px;
+}
