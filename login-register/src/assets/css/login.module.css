@@ -23,10 +23,99 @@
     align-items: center;
 }
 
-@media only screen and (max-width:900px) {
+.page {
+    padding: 51px 0 104px 0;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    column-gap: 5px;
+}
+
+.logo p {
+    color: var(--T, #313131);
+    font-family: Poppins;
+    font-size: 35.333px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 150%;
+    letter-spacing: -0.353px;
+}
+
+.pageBody {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+@media (max-width: 1200px) {
+    .page {
+        padding: 40px 0 80px 0;
+    }
+
+    .logo p {
+        font-size: 32px;
+    }
+
+    .pageBody {
+        gap: 30px;
+    }
+}
+
+@media (max-width: 900px) {
+    .page {
+        padding: 35px 0 70px 0;
+    }
+
     .pageBody {
         flex-direction: column;
-        gap: 20px;
         justify-content: center;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .logo {
+        justify-content: center;
+    }
+
+    .logo p {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 576px) {
+    .page {
+        padding: 25px 0 50px 0;
+    }
+
+    .logo p {
+        font-size: 24px;
+        letter-spacing: -0.2px;
+    }
+
+    .pageBody {
+        gap: 24px;
+    }
+}
+
+@media (max-width: 400px) {
+    .page {
+        padding: 20px 0 40px 0;
+    }
+
+    .logo {
+        flex-direction: column;
+        row-gap: 6px;
+    }
+
+    .logo p {
+        font-size: 20px;
+        text-align: center;
+    }
+
+    .pageBody {
+        gap: 20px;
     }
 }

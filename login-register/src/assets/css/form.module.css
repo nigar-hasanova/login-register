@@ -239,3 +239,141 @@ form button {
 .errorInput {
     border: 1px solid red;
 }
+
+@media (max-width: 992px) {
+    .formTop h2 {
+        font-size: 34px;
+    }
+
+    form {
+        row-gap: 32px;
+    }
+
+    .inputs {
+        gap: 20px;
+    }
+
+    .inputGrid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+}
+
+@media (max-width: 768px) {
+    .formTop h2 {
+        font-size: 30px;
+    }
+
+    .formTop p {
+        font-size: 15px;
+    }
+
+    .inputGrid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .mediaIcons {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .mediaIcons .media {
+        width: 100%;
+    }
+
+    .rem {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .forgot {
+        text-align: left;
+    }
+}
+
+@media (max-width: 576px) {
+    form {
+        row-gap: 24px;
+    }
+
+    .formTop {
+        row-gap: 12px;
+    }
+
+    .formTop h2 {
+        font-size: 26px;
+        text-align: center;
+    }
+
+    .formTop p {
+        font-size: 14px;
+        text-align: center;
+    }
+
+    .email input,
+    .inputWrapper input {
+        height: 50px;
+        font-size: 14px;
+        padding-left: 14px;
+    }
+
+    .eyeIcon {
+        right: 10px;
+        width: 18px;
+        height: 18px;
+    }
+
+    form button {
+        height: 46px;
+        font-size: 14px;
+    }
+
+    .formRegister {
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .loginWith {
+        gap: 10px;
+    }
+
+    .loginWith p {
+        font-size: 13px;
+        white-space: nowrap;
+    }
+
+    .mediaIcons {
+        gap: 12px;
+    }
+
+    .mediaIcons .media {
+        padding: 14px;
+    }
+}
+
+@media (max-width: 400px) {
+    .formTop h2 {
+        font-size: 22px;
+    }
+
+    .formTop p,
+    .remember p,
+    .forgot,
+    .formRegister p,
+    .formRegister .register {
+        font-size: 13px;
+    }
+
+    .email input,
+    .inputWrapper input {
+        height: 46px;
+        font-size: 13px;
+    }
+
+    form button {
+        height: 44px;
+        font-size: 13px;
+    }
+}
